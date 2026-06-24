@@ -1,0 +1,32 @@
+*{
+    margin: 5px;
+    padding: 0;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.card{
+
+    background-color: antiquewhite;
+    display: flex;
+flex-direction:column;
+align-items: center;
+}
+.title p{
+    color: green;
+}
+.Desc p{
+    text-align: center;
+}
+button:hover{
+    background-color: blue;
+    color: white;
+}
+@media (min-width: 768px) {
+    .card{
+        width: 80%;
+    }
+}
